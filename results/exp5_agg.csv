@@ -1,0 +1,5 @@
+,rho_dG,rho_dG,rho_obs,rho_obs,rho_score,rho_score,rho_Gamma,rho_Gamma,tau_int,tau_int,kalman_sigma1_Acl,kalman_sigma1_Acl
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+N,,,,,,,,,,,,
+30,0.8897,0.0209,0.952,0.0273,1.0,0.0,0.9955,0.0067,1.1851,0.2293,0.3376,0.0
+60,0.7978,0.0058,0.9634,0.033,1.0,0.0,1.0,0.0,1.1725,0.2936,0.3376,0.0
